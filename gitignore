@@ -1,0 +1,81 @@
+# =========================
+# Environment & secrets
+# =========================
+.env
+.env.*
+!.env.example
+
+# OAuth / credentials / cookies (DO NOT COMMIT)
+credentials.json
+client_secret*.json
+token.pickle
+cookies/
+*.pickle
+
+# Keys / misc secrets
+*.key
+*.pem
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtualenvs
+env/
+venv/
+ENV/
+.venv/
+
+# Build / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# =========================
+# Images and media outputs
+# =========================
+generated_images/
+*.jpg
+*.jpeg
+*.png
+
+# =========================
+# Runtime / local state
+# =========================
+processed_responses.txt
+state.db
+state.db-*
+
+# If you store other local runtime stuff:
+*.log
+
+# =========================
+# Generated artifacts
+# =========================
+artifacts/
+
+# =========================
+# IDE / editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
