@@ -2,7 +2,7 @@ from openai import OpenAI
 
 client = OpenAI(
   base_url="https://openrouter.ai/api/v1",
-  api_key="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",
+  api_key="",
 )
 
 completion = client.chat.completions.create(
